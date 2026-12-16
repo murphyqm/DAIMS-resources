@@ -43,3 +43,7 @@ Alternatively, [download the mp4 of the recording](https://github.com/murphyqm/D
 ### Documents
 
 The AI guide document will be uploaded here after proofing.
+
+## Contributing
+
+This page is written in Markdown, and is entirely held within the README of this repository. This page is easily updated by modifying that README file. 
